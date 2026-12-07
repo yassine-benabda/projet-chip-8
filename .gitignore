@@ -1,0 +1,4 @@
+test_rom
+*.o
+*.dSYM/
+.DS_Store
