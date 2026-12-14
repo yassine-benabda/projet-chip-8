@@ -1,18 +1,22 @@
-#ifndef RAM_H
-#define RAM_H
-
+#include <stdio.h>
+#include <stdlib.h>
 #include <stdint.h>
 
-#define RAM_SIZE 4096
-#define ROM_START_ADDR 0x0200
+#ifndef RAM
+#define RAM
 
 struct Ram {
-    uint8_t bytes[RAM_SIZE];
+    uint8_t bytes[4096];
 };
 
-void Ram_init(struct Ram* ram);
-int Read_Ram(const struct Ram* ram, int position, uint8_t* out_value);
-int Write_Ram(struct Ram* ram, int position, uint8_t data);
-int load_ROM(const char* file, struct Ram* ram);
+// read ram
+int Read_Ram(struct Ram *ram,int position);
 
-#endif
+// write ram
+int Write_Ram(struct Ram *ram, int position, uint8_t data );
+
+// insert rom
+int load_ROM(char * file, struct Ram *ram);
+
+// (*) NULL if no such node exists
+# endif
