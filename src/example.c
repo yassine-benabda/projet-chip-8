@@ -17,7 +17,7 @@
  | along with this program. If not, see <http://www.gnu.org/licenses/>.    |
  *-------------------------------------------------------------------------*/
 
-#include <display/display.h>
+#include "display/display.h"
 
 void go () {
         struct Display display;
